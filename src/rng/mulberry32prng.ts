@@ -9,7 +9,7 @@ export function mulberry32Prng(seed: number): Generator<number> {
   let state = seed >>> 0
 
   return {
-    next: () => {
+    next: (): number => {
       state = (state + 0x6d2b79f5) >>> 0
 
       let next = state

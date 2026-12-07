@@ -1,4 +1,4 @@
-import { typescript, vitest } from "@guillaume-docquier/oxlint"
+import { allowReExports, typescript, vitest } from "@guillaume-docquier/oxlint"
 import { defineConfig } from "oxlint"
 
 export default defineConfig({
@@ -10,10 +10,8 @@ export default defineConfig({
   ignorePatterns: ["*.gen.*"],
   overrides: [
     {
-      files: ["entry.tools-ts.ts"],
-      rules: {
-        "oxc/no-barrel-file": "off", // it's the only allowed barrel file
-      },
+      ...allowReExports,
+      files: ["**/entry.*.ts"],
     },
     {
       ...vitest,
@@ -26,7 +24,7 @@ export default defineConfig({
       {
         patterns: [
           {
-            regex: "(^|/)entry\\.tools-ts(\\.(js|ts|d\\.ts))?$",
+            regex: "(^|/)entry\\.[^/]+$",
             message: "Import directly from the module that defines the export.",
           },
         ],

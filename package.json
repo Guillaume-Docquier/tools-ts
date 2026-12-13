@@ -47,7 +47,7 @@
     "@logtape/redaction": "^2.4.3"
   },
   "devDependencies": {
-    "@guillaume-docquier/oxfmt": "^1.0.26",
+    "@guillaume-docquier/oxfmt": "^1.0.28",
     "@guillaume-docquier/oxlint": "1.12.0",
     "@semantic-release/exec": "^7.1.0",
     "@semantic-release/github": "^12.0.11",
@@ -55,13 +55,13 @@
     "@vitest/coverage-v8": "^5.1.0",
     "husky": "^9.1.7",
     "jiti": "^2.7.0",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.0",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2009",
     "semantic-release": "^26.0.1",
     "typescript": "~7.0.2",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^5.1.0",
     "zod": "^4.6.7"
   },

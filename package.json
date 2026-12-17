@@ -50,7 +50,7 @@
     "@guillaume-docquier/oxfmt": "^1.0.29",
     "@guillaume-docquier/oxlint": "1.12.1",
     "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/github": "^12.0.11",
+    "@semantic-release/github": "^13.0.0",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.0",
     "husky": "^9.1.7",

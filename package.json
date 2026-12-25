@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@guillaume-docquier/oxfmt": "^1.0.32",
-    "@guillaume-docquier/oxlint": "1.13.3",
+    "@guillaume-docquier/oxlint": "1.14.0",
     "@semantic-release/exec": "^8.0.1",
     "@semantic-release/github": "^13.0.2",
     "@types/node": "^26.6.12",
